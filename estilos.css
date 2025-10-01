@@ -1,82 +1,74 @@
-
-
-
 body{
-    max-width: 1366px;
+    max-width: 1366px; /*Esta propiedad es para que no coja mas tamaño que este*/
     width: 1366px;
-    margin: 0 auto;
+    margin: 0 auto; /*Margin 0 auto para que este en el medio y coja tamaño de caja contenedora*/
     padding: 0;
-    overflow-x: hidden;
+    overflow-x: hidden; /*Propiedad para qe nunca salga la barra de desplazamiento horizontal*/
     text-align: center;
     background-color: rgb(226, 206, 206);
 }
 
 #cabecera{
-    background-image: url(cabecera.png);
+    background-image: url(cabecera.png); /*Imagen de la cabecera*/
     max-width: 1366px;
-    text-align: center;
-    color: aliceblue;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center; /*Texto alineado al medio*/
+    color: aliceblue; /*Color en caso de que la imagen no funcione*/
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; /*Tipo de letra de la cabecera*/
     width: 1366px;
     height: 200px;
-    background-repeat: no-repeat;
+    background-repeat: no-repeat; /*Para que la imagen no salga repetida*/
 }
 #titulo{
-    opacity: 1 !important;
-    padding-top: 100px;
+    opacity: 1 !important; /*Opacidad a 1 importante para que no se difumine el texto*/
+    padding-top: 100px; /*Padding top ara que quede centrado en el medio*/
 }
 
 nav{
    width: 1366px;
    height: 76px;
-   background-color: coral;
-   text-align: center;
+   background-color: coral; /*Color del navegador*/
+   text-align: center; /*texto alineado al centro*/
    line-height: 60px;
    
-   display: inline-block;
+   display: inline-block; /*Pone los elementos de bloque en linea sin que pierdan las propiedades de elemento en bloque*/ 
 }
 
 nav ol {
-    justify-content: center;
-    display: inline-block;
-    list-style: none;
+    justify-content: center; /*contenido centrado*/
+    display: inline-block; 
+    list-style: none; /*sin estilo de lista*/
     padding: 0;
-    /*margin-left:83px;  */ 
 }
 
-nav ol li {
-    
-            
+nav ol li {      
     width: 400px;            
     text-align: center;       
-    box-sizing: border-box;   
     font-size: 15px;
-    font-weight: bold;
+    font-weight: bold; /*letras en negritas*/
     align-items: center;
     justify-content: center;
     display: inline-block;
     
 }
-nav ol li:first-child {
+nav ol li:first-child { /*el first child solo coge el primer elemento hijo del padre*/
   margin-left: 83px; /* centrado manual */
 }
 
-nav ol li a:hover{
+nav ol li a:hover{ /*hover es una propiedad para cuando pase el raton por encima haga lo siguiente*/
     text-decoration: none;
     color: white;
     background-color: gray;
-    border-radius: 6px;
+    border-radius: 6px; /*borde redondeado*/
     padding: 8px 16px;
 
 }
 
 .marquee-img {
     width: 340px;
-    margin-top: 10px;
     max-width: 900px;
     height: 230px;
-    object-fit: cover;
-    margin: 0 10px;
+    object-fit: cover; /*la imagen se recorta si fuese necesario per ultiliza todo el contenedor*/
+    margin: 10px 10px; 
 }
 #contenido{
     width: 1150px;
@@ -90,11 +82,11 @@ nav ol li a:hover{
 table {
     border: 1px solid #888;
     border-radius: 8px;
-    margin-left: 233px;
+    margin-left: 232px;
     width: 900px;
     max-width: 900px;
     
-    text-align: center;
+    text-align: left;
     border-collapse: separate;
     border-spacing: 0;
 }
@@ -113,19 +105,16 @@ footer {
     font-size: 16px;
 }
 
-
-
-
 .contenedor1{
     background-color: white;
     border-radius: 10px;
     margin-top: 10px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08); /*sombra para el contenedor*/
     width: 370px;
     height: 250px;
     text-align: center;
     font-size: 17px;
-    margin-left: 64px;
+    margin-left: 64px; 
     display: inline-block;
     vertical-align: top;
     justify-content: center;
