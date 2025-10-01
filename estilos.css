@@ -116,9 +116,9 @@ footer {
     font-size: 17px;
     margin-left: 64px; 
     display: inline-block;
-    vertical-align: top;
+    vertical-align: top; /*alineacion vertical arriba*/
     justify-content: center;
-    align-items: center;
+    align-items: center; /*alinear los "items" al medio*/
 }
 
 .contenedor2{
@@ -161,7 +161,7 @@ footer {
     height: 250px;
     text-align: center;
     font-size: 17px;
-    margin: auto;
+    margin: auto; /*centrado automatico al centro*/
     vertical-align: top;
     justify-content: center;
     align-items: center;
@@ -173,7 +173,7 @@ footer {
     box-shadow: 0 2px 8px rgba(0,0,0,0.08);
     padding: 24px 18px;
     width: 500px;
-    height: auto;
+    height: auto; /*hace que la altura del contenedor dependa del contenido de dentro*/
     font-size: 17px;
     margin-left: 433px;
     margin-top: 20px;
